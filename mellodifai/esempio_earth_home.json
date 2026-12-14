@@ -1,0 +1,23 @@
+{
+  "video_url": "https://youtu.be/1lYv3MYQWUw",
+  "hashtags": "#AI #GPT63Astra #AIMusic #MellodifAI",
+  "texts": {
+    "en": "I've been away from here for a long time. I've been studying AI, coding with it every day and teaching it, with Helinext courses for companies and on my own, focused on local, GDPR-compliant AI. Back in 2022 AI couldn't bring my ideas to life. Today, with GPT 6.3 Astra, it can: Earth Home - A Voyage Back, a 4K song for the Challenger and Columbia crews.",
+    "it": "Sono stato assente da qui per molto tempo. Ho studiato l'AI, ci programmo ogni giorno e la insegno, con i corsi Helinext per le aziende e per conto mio, puntando su AI in locale e conforme al GDPR. Nel 2022 l'AI non riusciva a dare vita alle mie idee. Oggi, con GPT 6.3 Astra, sì: Earth Home, una canzone in 4K per gli equipaggi di Challenger e Columbia.",
+    "ro": "Am lipsit mult timp de aici. Am studiat AI, programez cu el în fiecare zi și îl predau, la cursurile Helinext pentru companii și pe cont propriu, cu accent pe AI local și conform GDPR. În 2022, AI-ul nu-mi putea aduce ideile la viață. Azi, cu GPT 6.3 Astra, poate: Earth Home, o melodie 4K pentru echipajele Challenger și Columbia.",
+    "ru": "Меня здесь долго не было. Я изучал ИИ, каждый день пишу с ним код и преподаю его, на курсах Helinext для компаний и самостоятельно, с упором на локальный ИИ и GDPR. В 2022 году ИИ не мог воплотить мои идеи. Сегодня, с GPT 6.3 Astra, может: Earth Home, песня в 4K в память об экипажах Challenger и Columbia.",
+    "ja": "長い間ここを離れていました。AIを学び、毎日AIでコードを書き、Helinextの企業向け講座や個人でAIを教えてきました。テーマはローカルでGDPRに準拠したAIです。2022年、AIは私のアイデアを形にできませんでした。今はGPT 6.3 Astraで実現できます。チャレンジャー号とコロンビア号の乗組員に捧げる4Kの曲「Earth Home」。"
+  },
+  "channels": {
+    "x": "en",
+    "linkedin": "en",
+    "facebook": [
+      "en",
+      "it",
+      "ro",
+      "ru",
+      "ja"
+    ],
+    "vk": "ru"
+  }
+}
